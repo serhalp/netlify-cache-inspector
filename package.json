@@ -25,7 +25,7 @@
     "@netlify/nuxt": "1.0.1",
     "date-fns": "^4.4.0",
     "highlight.js": "^11.11.1",
-    "nuxt": "npm:nuxt-nightly@5.0.0-2611301344-d5833b1",
+    "nuxt": "npm:nuxt-nightly@5.0.0-2612012139-2cf4baa",
     "vue": "^3.5.39",
     "vue-router": "^5.1.0"
   },
